@@ -15,6 +15,6 @@ Things I'm good in — the tools I reach for every day:
 
 ## 🚀 Projects I'm building
 
-- **Windows Maintenance Scripts** — batch scripts for controlled maintenance restarts, with a safe-stop option.
+Projects coming soon — real ones are on the way.
 
 More project details, skills, and background coming soon.
