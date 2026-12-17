@@ -12,7 +12,6 @@ Welcome to my GitHub. I work in technical support, where my focus is turning mes
 
 ## 🚀 Projects I'm building
 
-- **CDAT Training for L1** — a training deck teaching L1 staff how to navigate CDAT folders and files, locate specific error codes, isolate hardware from software, and act themselves first — escalating to L2 only with a complete evidence package.
 - **Windows Maintenance Scripts** — batch scripts for controlled maintenance restarts, with a safe-stop option.
 
 ## 💡 How I work
