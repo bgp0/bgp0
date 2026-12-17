@@ -15,6 +15,9 @@ Things I'm good in — the tools I reach for every day:
 
 ## 🚀 Projects I'm building
 
-Projects coming soon — real ones are on the way.
+- 🚚 **SwiftBox Logistics** — a delivery company site with a live tracking widget. [Live demo](https://bgp0.github.io/delivery-company-website/) · [Repo](https://github.com/bgp0/delivery-company-website)
+- 🍽️ **Ember & Olive** — a seasonal restaurant site with menu and reservations. [Live demo](https://bgp0.github.io/restaurant-website/) · [Repo](https://github.com/bgp0/restaurant-website)
+- 💈 **The Gilded Razor** — a barber shop site with services and booking. [Live demo](https://bgp0.github.io/barber-shop-website/) · [Repo](https://github.com/bgp0/barber-shop-website)
+- 📸 **Elena Voss** — a photographer portfolio with gallery and packages. [Live demo](https://bgp0.github.io/photographer-website/) · [Repo](https://github.com/bgp0/photographer-website)
 
 More project details, skills, and background coming soon.
