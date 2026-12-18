@@ -19,5 +19,7 @@ Things I'm good in — the tools I reach for every day:
 - 🍽️ **Ember & Olive** — a seasonal restaurant site with menu and reservations. [Live demo](https://bgp0.github.io/restaurant-website/) · [Repo](https://github.com/bgp0/restaurant-website)
 - 💈 **The Gilded Razor** — a barber shop site with services and booking. [Live demo](https://bgp0.github.io/barber-shop-website/) · [Repo](https://github.com/bgp0/barber-shop-website)
 - 📸 **Elena Voss** — a photographer portfolio with gallery and packages. [Live demo](https://bgp0.github.io/photographer-website/) · [Repo](https://github.com/bgp0/photographer-website)
+- ☕ **Copper Cup** — a coffee shop site with menu tabs and a build-your-cup price calculator. [Live demo](https://bgp0.github.io/coffee-shop-website/) · [Repo](https://github.com/bgp0/coffee-shop-website)
+- 🏋️ **Forge Fitness** — a gym site with class schedule filters, a BMI calculator and membership plans. [Live demo](https://bgp0.github.io/gym-fitness-website/) · [Repo](https://github.com/bgp0/gym-fitness-website)
 
 More project details, skills, and background coming soon.
