@@ -25,5 +25,15 @@ Things I'm good in — the tools I reach for every day:
 - 🏡 **Harbor & Vale** — a real estate agency site with filterable listings and a mortgage calculator. [Live demo](https://bgp0.github.io/real-estate-agency-website/) · [Repo](https://github.com/bgp0/real-estate-agency-website)
 - ✈️ **Wander Atlas** — a travel agency site with region trip filters and a holiday cost estimator. [Live demo](https://bgp0.github.io/travel-agency-website/) · [Repo](https://github.com/bgp0/travel-agency-website)
 - 🐾 **The Wagging Tail** — a pet shop & grooming site with product filters, a basket and a grooming price calculator. [Live demo](https://bgp0.github.io/pet-shop-website/) · [Repo](https://github.com/bgp0/pet-shop-website)
+- 🏥 **NovaCare Medical Center** — a multi-specialty medical center site with doctor directory, specialty filters and appointment booking. [Live demo](https://bgp0.github.io/medical-center-website/) · [Repo](https://github.com/bgp0/medical-center-website)
+- 🦷 **BrightSmile Dental Clinic** — a dental clinic site with price list, smile-cost estimator and appointment booking. [Live demo](https://bgp0.github.io/dental-clinic-website/) · [Repo](https://github.com/bgp0/dental-clinic-website)
+- 💰 **Ledgerly** — an expense tracker and budget planner with category budgets, charts and CSV export. [Live demo](https://bgp0.github.io/expense-tracker-app/) · [Repo](https://github.com/bgp0/expense-tracker-app)
+- 🔐 **VaultKit** — a client-side security toolkit: password generator, strength checker, passphrase, QR codes and hashes. [Live demo](https://bgp0.github.io/security-toolkit-app/) · [Repo](https://github.com/bgp0/security-toolkit-app)
+- 🌶️ **Saffron & Smoke** — an interactive restaurant menu with cart and an admin panel to manage dishes, prices and photos. [Live demo](https://bgp0.github.io/restaurant-menu-admin/) · [Repo](https://github.com/bgp0/restaurant-menu-admin)
 
 More project details, skills, and background coming soon.
+
+
+
+
+
