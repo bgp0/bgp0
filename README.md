@@ -23,5 +23,7 @@ Things I'm good in — the tools I reach for every day:
 - 🏋️ **Forge Fitness** — a gym site with class schedule filters, a BMI calculator and membership plans. [Live demo](https://bgp0.github.io/gym-fitness-website/) · [Repo](https://github.com/bgp0/gym-fitness-website)
 - 🥐 **Golden Crumb** — a bakery site with menu tabs and a pre-order basket calculator. [Live demo](https://bgp0.github.io/bakery-website/) · [Repo](https://github.com/bgp0/bakery-website)
 - 🏡 **Harbor & Vale** — a real estate agency site with filterable listings and a mortgage calculator. [Live demo](https://bgp0.github.io/real-estate-agency-website/) · [Repo](https://github.com/bgp0/real-estate-agency-website)
+- ✈️ **Wander Atlas** — a travel agency site with region trip filters and a holiday cost estimator. [Live demo](https://bgp0.github.io/travel-agency-website/) · [Repo](https://github.com/bgp0/travel-agency-website)
+- 🐾 **The Wagging Tail** — a pet shop & grooming site with product filters, a basket and a grooming price calculator. [Live demo](https://bgp0.github.io/pet-shop-website/) · [Repo](https://github.com/bgp0/pet-shop-website)
 
 More project details, skills, and background coming soon.
