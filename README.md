@@ -30,6 +30,9 @@ Things I'm good in — the tools I reach for every day:
 - 💰 **Ledgerly** — an expense tracker and budget planner with category budgets, charts and CSV export. [Live demo](https://bgp0.github.io/expense-tracker-app/) · [Repo](https://github.com/bgp0/expense-tracker-app)
 - 🔐 **VaultKit** — a client-side security toolkit: password generator, strength checker, passphrase, QR codes and hashes. [Live demo](https://bgp0.github.io/security-toolkit-app/) · [Repo](https://github.com/bgp0/security-toolkit-app)
 - 🌶️ **Saffron & Smoke** — an interactive restaurant menu with cart and an admin panel to manage dishes, prices and photos. [Live demo](https://bgp0.github.io/restaurant-menu-admin/) · [Repo](https://github.com/bgp0/restaurant-menu-admin)
+- 💊 **CarePlus Pharmacy** — pharmacy catalogue, cart, checkout and refill reminders. [Live demo](https://bgp0.github.io/pharmacy-website/) · [Repo](https://github.com/bgp0/pharmacy-website)
+- 🧾 **InvoiceFlow** — invoice generator with live preview, multi-currency, saving and print-to-PDF. [Live demo](https://bgp0.github.io/invoice-generator-app/) · [Repo](https://github.com/bgp0/invoice-generator-app)
+- 💇 **Lumiere Salon** — salon services, booking with time slots, PIN admin panel. [Live demo](https://bgp0.github.io/salon-booking-admin/) · [Repo](https://github.com/bgp0/salon-booking-admin)
 
 More project details, skills, and background coming soon.
 
