@@ -1,17 +1,24 @@
-# 👋 Hi, I'm Hassan El-Rowiny
-
-**Premier Technical Support Specialist at Lenovo** · Egypt
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Hassan El-Rowiny — Premier Technical Support Specialist" src="assets/hero-dark.svg" width="100%">
+</picture>
 
 ## 🧰 My toolbox
 
 Things I'm good in — the tools I reach for every day:
 
-- **Support & operations:** Microsoft Dynamics 365 · WFM system · Microsoft Power Apps
-- **Diagnostics & debugging:** WinDbg · htop
-- **Data & development:** SSMS · SSDT · Azure SQL Database / Managed Instance · .NET / C# · go-mssqldb
-- **Web:** WordPress (everything related) · HTML · JavaScript · basic front-end — and back-end is my strong side: I'm really good in back end
-- **IDEs, terminal & testing:** JetBrains Toolbox · Eclipse · Warp Terminal · Firefox Developer Edition · Bruno
-- **Hardware:** screwdrivers · nut drivers · pliers
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg">
+  <img alt="My toolbox" src="assets/toolbox-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img alt="" src="assets/divider-dark.svg" width="100%">
+</picture>
 
 ## 🚀 Projects I'm building
 
@@ -35,8 +42,3 @@ Things I'm good in — the tools I reach for every day:
 - 💇 **Lumiere Salon** — salon services, booking with time slots, PIN admin panel. [Live demo](https://bgp0.github.io/salon-booking-admin/) · [Repo](https://github.com/bgp0/salon-booking-admin)
 
 More project details, skills, and background coming soon.
-
-
-
-
-
