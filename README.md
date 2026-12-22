@@ -40,5 +40,8 @@ Things I'm good in — the tools I reach for every day:
 - 💊 **CarePlus Pharmacy** — pharmacy catalogue, cart, checkout and refill reminders. [Live demo](https://bgp0.github.io/pharmacy-website/) · [Repo](https://github.com/bgp0/pharmacy-website)
 - 🧾 **InvoiceFlow** — invoice generator with live preview, multi-currency, saving and print-to-PDF. [Live demo](https://bgp0.github.io/invoice-generator-app/) · [Repo](https://github.com/bgp0/invoice-generator-app)
 - 💇 **Lumiere Salon** — salon services, booking with time slots, PIN admin panel. [Live demo](https://bgp0.github.io/salon-booking-admin/) · [Repo](https://github.com/bgp0/salon-booking-admin)
+- 🧪 **LabScope Diagnostics** — lab tests catalogue, cart and home-visit booking. [Live demo](https://bgp0.github.io/lab-tests-booking-website/) · [Repo](https://github.com/bgp0/lab-tests-booking-website)
+- 🔥 **Streakly** — habit tracker with check-ins, week grid, streaks and charts. [Live demo](https://bgp0.github.io/habit-tracker-app/) · [Repo](https://github.com/bgp0/habit-tracker-app)
+- 🛍️ **Northwind Goods** — shop catalogue, cart, checkout and PIN admin panel. [Live demo](https://bgp0.github.io/shop-catalog-admin/) · [Repo](https://github.com/bgp0/shop-catalog-admin)
 
 More project details, skills, and background coming soon.
