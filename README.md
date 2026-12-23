@@ -43,5 +43,8 @@ Things I'm good in — the tools I reach for every day:
 - 🧪 **LabScope Diagnostics** — lab tests catalogue, cart and home-visit booking. [Live demo](https://bgp0.github.io/lab-tests-booking-website/) · [Repo](https://github.com/bgp0/lab-tests-booking-website)
 - 🔥 **Streakly** — habit tracker with check-ins, week grid, streaks and charts. [Live demo](https://bgp0.github.io/habit-tracker-app/) · [Repo](https://github.com/bgp0/habit-tracker-app)
 - 🛍️ **Northwind Goods** — shop catalogue, cart, checkout and PIN admin panel. [Live demo](https://bgp0.github.io/shop-catalog-admin/) · [Repo](https://github.com/bgp0/shop-catalog-admin)
+- 🩺 **MoveWell Physiotherapy** — physiotherapy clinic site with treatments, therapist directory, package estimator and booking. [Live demo](https://bgp0.github.io/physiotherapy-clinic-website/) · [Repo](https://github.com/bgp0/physiotherapy-clinic-website)
+- 🍅 **FocusFlow** — pomodoro focus timer with tasks, custom durations, stats and a 7-day chart. [Live demo](https://bgp0.github.io/pomodoro-focus-timer/) · [Repo](https://github.com/bgp0/pomodoro-focus-timer)
+- 🏨 **CuraPoint Clinics** — doctor directory and appointment booking with a PIN admin panel for doctors and appointments. [Live demo](https://bgp0.github.io/clinic-booking-admin/) · [Repo](https://github.com/bgp0/clinic-booking-admin)
 
 More project details, skills, and background coming soon.
