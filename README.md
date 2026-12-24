@@ -93,6 +93,6 @@ Things I'm good in — the tools I reach for every day:
 <td width="50%"></td>
 </tr></table>
 
-More project details, skills, and background coming soon.
+🌐 **Full portfolio:** [bgp0.github.io/hassan-portfolio](https://bgp0.github.io/hassan-portfolio/)
 
 <!-- Adding a project? Append it to PROJECTS in generate.py (local source workspace/github-profile-animated/), run python3 generate.py, then push README.md + assets/projects-header-*.svg + assets/cards/*.svg + assets/btn-*.svg. Count + progress header update automatically. -->
