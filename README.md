@@ -47,4 +47,7 @@ Things I'm good in — the tools I reach for every day:
 - 🍅 **FocusFlow** — pomodoro focus timer with tasks, custom durations, stats and a 7-day chart. [Live demo](https://bgp0.github.io/pomodoro-focus-timer/) · [Repo](https://github.com/bgp0/pomodoro-focus-timer)
 - 🏨 **CuraPoint Clinics** — doctor directory and appointment booking with a PIN admin panel for doctors and appointments. [Live demo](https://bgp0.github.io/clinic-booking-admin/) · [Repo](https://github.com/bgp0/clinic-booking-admin)
 
+- 🗣️ **Kalemati** — an RTL Arabic vocabulary quiz and flashcards app with categories, streaks and mistake review. [Live demo](https://bgp0.github.io/arabic-vocabulary-quiz/) · [Repo](https://github.com/bgp0/arabic-vocabulary-quiz)
+- 🌐 **subnet-calculator-cli** — an offline IPv4 subnet calculator CLI in Node.js with JSON output and tests. [Repo](https://github.com/bgp0/subnet-calculator-cli)
+- 📊 **workout-log-analyzer** — a Python tool that turns a CSV workout log into weekly volume, muscle totals, personal records and an SVG chart. [Repo](https://github.com/bgp0/workout-log-analyzer)
 More project details, skills, and background coming soon.
