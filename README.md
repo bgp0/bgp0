@@ -23,12 +23,12 @@ Things I'm good in — the tools I reach for every day:
 
 ## 🚀 Projects I'm building
 
-**36 projects and counting** — real, working builds, grouped by what they do. Hit **LIVE** to open the demo, or **CODE** to read the source.
+**39 projects and counting** — real, working builds, grouped by what they do. Hit **LIVE** to open the demo, or **CODE** to read the source.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/projects-header-light.svg">
-  <img alt="36 of 100 projects built" src="assets/projects-header-dark.svg" width="100%">
+  <img alt="39 of 100 projects built" src="assets/projects-header-dark.svg" width="100%">
 </picture>
 
 ### 🏥 Medical & clinics · 6 built
@@ -92,7 +92,7 @@ Things I'm good in — the tools I reach for every day:
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/plant-care-tracker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/plant-care-tracker-light.svg"><img alt="Verdant Plant Care" src="assets/cards/plant-care-tracker-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/plant-care-tracker/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="Verdant Plant Care live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/plant-care-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="Verdant Plant Care code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
 </tr></table>
 
-### 🛠️ Developer, data & learning · 7 built
+### 🛠️ Developer, data & learning · 10 built
 
 <table width="100%"><tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/arabic-vocabulary-quiz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/arabic-vocabulary-quiz-light.svg"><img alt="Kalemati" src="assets/cards/arabic-vocabulary-quiz-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/arabic-vocabulary-quiz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="Kalemati live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/arabic-vocabulary-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="Kalemati code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
@@ -105,7 +105,10 @@ Things I'm good in — the tools I reach for every day:
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/csv-data-cleaner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/csv-data-cleaner-light.svg"><img alt="csv-data-cleaner" src="assets/cards/csv-data-cleaner-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/csv-data-cleaner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="csv-data-cleaner code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
 </tr><tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/country-explorer-cli-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/country-explorer-cli-light.svg"><img alt="country-explorer-cli" src="assets/cards/country-explorer-cli-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/country-explorer-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="country-explorer-cli code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/typing-speed-trainer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/typing-speed-trainer-light.svg"><img alt="KeyFlow Typing Trainer" src="assets/cards/typing-speed-trainer-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/typing-speed-trainer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="KeyFlow Typing Trainer live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/typing-speed-trainer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="KeyFlow Typing Trainer code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
+</tr><tr>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sleep-log-analyzer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/sleep-log-analyzer-light.svg"><img alt="sleep-log-analyzer" src="assets/cards/sleep-log-analyzer-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/sleep-log-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="sleep-log-analyzer code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jwt-decoder-cli-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jwt-decoder-cli-light.svg"><img alt="jwt-decoder-cli" src="assets/cards/jwt-decoder-cli-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/jwt-decoder-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="jwt-decoder-cli code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
 </tr></table>
 
 🌐 **Full portfolio:** [bgp0.github.io/hassan-portfolio](https://bgp0.github.io/hassan-portfolio/)
