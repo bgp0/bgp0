@@ -23,12 +23,12 @@ Things I'm good in — the tools I reach for every day:
 
 ## 🚀 Projects I'm building
 
-**42 projects and counting** — real, working builds, grouped by what they do. Hit **LIVE** to open the demo, or **CODE** to read the source.
+**45 projects and counting** — real, working builds, grouped by what they do. Hit **LIVE** to open the demo, or **CODE** to read the source.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/projects-header-light.svg">
-  <img alt="42 of 100 projects built" src="assets/projects-header-dark.svg" width="100%">
+  <img alt="45 of 100 projects built" src="assets/projects-header-dark.svg" width="100%">
 </picture>
 
 ### 🏥 Medical & clinics · 6 built
@@ -76,7 +76,7 @@ Things I'm good in — the tools I reach for every day:
 <td width="50%"></td>
 </tr></table>
 
-### ⚡ Productivity & personal tools · 9 built
+### ⚡ Productivity & personal tools · 10 built
 
 <table width="100%"><tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/expense-tracker-app-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/expense-tracker-app-light.svg"><img alt="Ledgerly" src="assets/cards/expense-tracker-app-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/expense-tracker-app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="Ledgerly live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/expense-tracker-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="Ledgerly code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
@@ -92,10 +92,10 @@ Things I'm good in — the tools I reach for every day:
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/plant-care-tracker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/plant-care-tracker-light.svg"><img alt="Verdant Plant Care" src="assets/cards/plant-care-tracker-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/plant-care-tracker/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="Verdant Plant Care live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/plant-care-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="Verdant Plant Care code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
 </tr><tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/trip-budget-planner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/trip-budget-planner-light.svg"><img alt="WanderBudget Trip Planner" src="assets/cards/trip-budget-planner-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/trip-budget-planner/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="WanderBudget Trip Planner live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/trip-budget-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="WanderBudget Trip Planner code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/metronome-practice-app-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/metronome-practice-app-light.svg"><img alt="TempoLab Metronome" src="assets/cards/metronome-practice-app-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/metronome-practice-app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="TempoLab Metronome live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/metronome-practice-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="TempoLab Metronome code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
 </tr></table>
 
-### 🛠️ Developer, data & learning · 12 built
+### 🛠️ Developer, data & learning · 14 built
 
 <table width="100%"><tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/arabic-vocabulary-quiz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/arabic-vocabulary-quiz-light.svg"><img alt="Kalemati" src="assets/cards/arabic-vocabulary-quiz-dark.svg" width="100%"></picture><br><a href="https://bgp0.github.io/arabic-vocabulary-quiz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-live-light.svg"><img alt="Kalemati live demo" src="assets/btn-live-dark.svg" width="132"></picture></a> <a href="https://github.com/bgp0/arabic-vocabulary-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="Kalemati code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
@@ -115,6 +115,9 @@ Things I'm good in — the tools I reach for every day:
 </tr><tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/log-file-analyzer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/log-file-analyzer-light.svg"><img alt="log-file-analyzer" src="assets/cards/log-file-analyzer-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/log-file-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="log-file-analyzer code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/isbn-validator-cli-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/isbn-validator-cli-light.svg"><img alt="isbn-validator-cli" src="assets/cards/isbn-validator-cli-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/isbn-validator-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="isbn-validator-cli code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
+</tr><tr>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/bank-statement-analyzer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/bank-statement-analyzer-light.svg"><img alt="bank-statement-analyzer" src="assets/cards/bank-statement-analyzer-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/bank-statement-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="bank-statement-analyzer code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/morse-code-translator-cli-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/morse-code-translator-cli-light.svg"><img alt="morse-code-translator-cli" src="assets/cards/morse-code-translator-cli-dark.svg" width="100%"></picture><br><a href="https://github.com/bgp0/morse-code-translator-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img alt="morse-code-translator-cli code" src="assets/btn-code-dark.svg" width="132"></picture></a></td>
 </tr></table>
 
 🌐 **Full portfolio:** [bgp0.github.io/hassan-portfolio](https://bgp0.github.io/hassan-portfolio/)
